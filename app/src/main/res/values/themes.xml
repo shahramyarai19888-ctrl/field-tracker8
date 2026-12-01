@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.FieldTracker" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
